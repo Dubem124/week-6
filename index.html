@@ -1,0 +1,58 @@
+<!doctype html>
+
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" placeholder="you@example.com" />
+<small class="error" id="err-email"></small>
+
+
+<label for="age">Age</label>
+<input id="age" name="age" type="number" placeholder="18" />
+<small class="error" id="err-age"></small>
+
+
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" placeholder="Tell us something..." maxlength="300"></textarea>
+<div class="meta-row">
+<small class="muted"><span id="char-count">0</span>/300</small>
+</div>
+<small class="error" id="err-message"></small>
+
+
+<label class="checkbox-label">
+<input id="terms" name="terms" type="checkbox" /> I agree to the terms
+</label>
+<small class="error" id="err-terms"></small>
+
+
+<div class="form-actions">
+<button type="submit">Send</button>
+<button type="button" id="reset-btn">Reset</button>
+</div>
+
+
+<div id="form-success" class="success" aria-live="polite"></div>
+</form>
+</aside>
+</main>
+
+
+<!-- Modal markup (hidden until opened) -->
+<div id="modal" class="modal" aria-hidden="true">
+<div class="modal-content">
+<button id="close-modal" class="close">×</button>
+<h3>Modal Title</h3>
+<p>This is a custom modal. It demonstrates event handling for buttons and keyboard (Escape to close).</p>
+</div>
+</div>
+
+
+<footer class="site-footer">
+<small class="muted">Interactive demo • Vanilla JS • Custom validation</small>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
